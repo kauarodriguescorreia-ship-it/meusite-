@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Sites Profissionais com IA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+  --bg:#0b1220;
+  --card:#111a2e;
+  --primary:#4f46e5;
+  --accent:#22c55e;
+  --text:#e5e7eb;
+  --muted:#9ca3af;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter,Arial,sans-serif;
+  background:linear-gradient(180deg,#020617,#0b1220);
+  color:var(--text);
+}
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:40px 20px;
+}
+.hero{
+  display:grid;
+  gap:30px;
+  padding:80px 20px;
+  text-align:center;
+}
+.badge{
+  display:inline-block;
+  background:rgba(79,70,229,.15);
+  color:#c7d2fe;
+  padding:8px 14px;
+  border-radius:999px;
+  font-size:.85em;
+}
+.hero h1{
+  font-size:2.6em;
+  line-height:1.1;
+}
+.hero p{
+  color:var(--muted);
+  max-width:600px;
+  margin:auto;
+  font-size:1.1em;
+}
+.cta{
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+.btn{
+  padding:15px 28px;
+  border-radius:10px;
+  font-weight:600;
+  text-decoration:none;
+  transition:.2s;
+}
+.btn.primary{
+  background:var(--primary);
+  color:white;
+}
+.btn.primary:hover{transform:scale(1.04)}
+.btn.outline{
+  border:1px solid #334155;
+  color:#e5e7eb;
+}
+.section{
+  padding:70px 20px;
+}
+.section h2{
+  text-align:center;
+  font-size:2em;
+  margin-bottom:15px;
+}
+.section p.sub{
+  text-align:center;
+  color:var(--muted);
+  max-width:600px;
+  margin:0 auto 40px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:25px;
+}
+.card{
+  background:linear-gradient(180deg,#0f172a,#020617);
+  border:1px solid #1e293b;
+  padding:30px;
+  border-radius:16px;
+}
+.card h3{
+  margin-top:10px;
+}
+.steps{
+  counter-reset:step;
+}
+.step{
+  position:relative;
+  padding-left:50px;
+}
+.step::before{
+  counter-increment:step;
+  content:counter(step);
+  position:absolute;
+  left:0;
+  top:0;
+  width:36px;
+  height:36px;
+  border-radius:50%;
+  background:var(--primary);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:700;
+}
+.highlight{
+  background:linear-gradient(135deg,#4f46e5,#22c55e);
+  padding:60px 20px;
+  border-radius:20px;
+  text-align:center;
+}
+footer{
+  text-align:center;
+  padding:30px;
+  color:#94a3b8;
+  font-size:.9em;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero container">
+  <span class="badge">🚀 Sites criados com IA</span>
+  <h1>Criação de Sites Modernos<br>que Geram Resultados</h1>
+  <p>Sites rápidos, responsivos e focados em conversão. Ideal para negócios locais, serviços e produtos digitais.</p>
+  <div class="cta">
+    <a href="https://wa.me/55SEUNUMEROAQUI" class="btn primary">Falar no WhatsApp</a>
+    <a href="#beneficios" class="btn outline">Ver benefícios</a>
+  </div>
+</section>
+
+<section id="beneficios" class="section container">
+  <h2>Por que escolher esse site?</h2>
+  <p class="sub">Design atual, feito para passar confiança e vender.</p>
+  <div class="grid">
+    <div class="card"><h3>⚡ Rápido</h3><p>Carrega em segundos.</p></div>
+    <div class="card"><h3>📱 Responsivo</h3><p>Perfeito no celular.</p></div>
+    <div class="card"><h3>🎯 Conversão</h3><p>Foco em gerar contatos.</p></div>
+    <div class="card"><h3>🤖 IA</h3><p>Criado com inteligência artificial.</p></div>
+  </div>
+</section>
+
+<section class="section container">
+  <h2>Como funciona</h2>
+  <p class="sub">Processo simples e rápido.</p>
+  <div class="grid steps">
+    <div class="card step"><h3>Contato</h3><p>Você chama no WhatsApp.</p></div>
+    <div class="card step"><h3>Briefing</h3><p>Define o que precisa.</p></div>
+    <div class="card step"><h3>Entrega</h3><p>Site pronto em pouco tempo.</p></div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="highlight">
+    <h2>Pronto para ter seu site?</h2>
+    <p>Entre em contato agora e comece hoje.</p>
+    <a href="https://wa.me/5527999594636" class="btn primary">Quero meu site</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 • kaua • Todos os direitos reservados
+</footer>
+
+</body>
+</html>
